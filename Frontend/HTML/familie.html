@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Familie – Ryddeapp</title>
+    <link rel="stylesheet" href="../Css/Navstyle.css" />
+    <link rel="stylesheet" href="../Css/indexstyle.css" />
+  </head>
+  <body>
+    <nav class="navigation" aria-label="Hovedmeny">
+      <a href="/HTML/index.html">Hjem</a>
+      <a class="active" href="/HTML/familie.html" aria-current="page">Familie</a>
+      <a href="/HTML/Registrerarbeid.html">Husarbeid</a>
+      <a href="/HTML/familie.html">Profil</a>
+      <button id="logout-button" type="button">Logg ut</button>
+    </nav>
+    <main class="dashboard">
+      <header class="dashboard-header">
+        <div>
+          <p class="eyebrow">Familieoversikt</p>
+          <h1 id="family-name">Familie</h1>
+        </div>
+      </header>
+      <section class="panel">
+        <h2>Medlemmer</h2>
+        <div id="family-members" class="leaderboard"></div>
+      </section>
+    </main>
+    <script src="../JS/family.js" defer></script>
+  </body>
+</html>

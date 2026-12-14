@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="nb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innlogging – Ryddeapp</title>
+  <link rel="stylesheet" href="../Css/Innloggingstyle.css" />
+</head>
+<body>
+  <main class="auth-card">
+    <h1>Ryddeapp</h1>
+    <section id="login-panel" aria-labelledby="login-title">
+      <h2 id="login-title">Logg inn</h2>
+      <form id="login-form">
+        <label for="login-username">Brukernavn</label>
+        <input id="login-username" name="username" autocomplete="username" required />
+        <label for="login-password">Passord</label>
+        <input id="login-password" name="password" type="password" autocomplete="current-password" required />
+        <button type="submit">Logg inn</button>
+      </form>
+      <p>Har du ikke bruker? <button class="text-button" type="button" data-show-register>Lag ny bruker</button></p>
+    </section>
+
+    <section id="register-panel" aria-labelledby="register-title" hidden>
+      <h2 id="register-title">Lag ny bruker</h2>
+      <p>Du oppretter en ny familie og blir administrator for familien.</p>
+      <form id="register-form">
+        <label for="register-first-name">Fornavn</label>
+        <input id="register-first-name" name="firstName" autocomplete="given-name" maxlength="60" required />
+        <label for="register-family-name">Familienavn</label>
+        <input id="register-family-name" name="familyName" autocomplete="organization" maxlength="60" required />
+        <label for="register-username">Brukernavn</label>
+        <input id="register-username" name="username" autocomplete="username" minlength="3" maxlength="32" required />
+        <label for="register-password">Passord (minst 8 tegn)</label>
+        <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" required />
+        <button type="submit">Opprett bruker</button>
+      </form>
+      <p>Har du allerede bruker? <button class="text-button" type="button" data-show-login>Logg inn</button></p>
+    </section>
+    <p id="form-message" role="status" aria-live="polite"></p>
+  </main>
+  <script src="../JS/inlogging.js" defer></script>
+</body>
+</html>

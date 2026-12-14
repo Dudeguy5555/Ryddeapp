@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ryddeapp Hjem</title>
+    <link rel="stylesheet" href="../Css/Navstyle.css" />
+    <link rel="stylesheet" href="../Css/indexstyle.css" />
+  </head>
+  <body>
+    <nav class="navigation" aria-label="Hovedmeny">
+      <a class="active" href="/HTML/index.html" aria-current="page">Hjem</a>
+      <a href="/HTML/familie.html">Familie</a>
+      <a href="/HTML/Registrerarbeid.html">Husarbeid</a>
+      <a href="/HTML/familie.html">Profil</a>
+      <button id="logout-button" type="button">Logg ut</button>
+    </nav>
+    <main class="dashboard">
+      <header class="dashboard-header">
+        <div>
+          <p class="eyebrow" id="family-name">Din familie</p>
+          <h1 id="welcome-message">Ryddeapp</h1>
+        </div>
+        <a class="primary-action" href="/HTML/Registrerarbeid.html">+ Registrer arbeid</a>
+      </header>
+      <section class="summary-grid" aria-label="Oversikt">
+        <article class="summary-card">
+          <span>Familiepoeng</span>
+          <strong id="family-points">0</strong>
+        </article>
+        <article class="summary-card">
+          <span>Oppgaver fullført</span>
+          <strong id="completion-count">0</strong>
+        </article>
+      </section>
+      <section class="dashboard-grid">
+        <article class="panel">
+          <h2>Familiepoeng</h2>
+          <div id="leaderboard" class="leaderboard"></div>
+        </article>
+        <article class="panel">
+          <h2>Siste registreringer</h2>
+          <div id="recent-completions" class="activity-list"></div>
+        </article>
+      </section>
+    </main>
+    <script src="../JS/session.js" defer></script>
+  </body>
+</html>

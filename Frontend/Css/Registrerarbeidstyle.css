@@ -1,0 +1,118 @@
+.work-registration {
+  width: min(100% - 2rem, 40rem);
+  margin: 2rem auto;
+}
+
+.work-registration h1 {
+  margin-bottom: 1.5rem;
+  color: #333;
+  text-align: center;
+}
+
+.work-card {
+  padding: 1.5rem;
+  border: 1px solid #d8dedb;
+  border-radius: 0.75rem;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+}
+
+.work-card h2 {
+  margin: 0 0 1rem;
+  color: #333;
+}
+
+.work-card {
+  display: grid;
+  gap: 0.65rem;
+}
+
+.work-card select,
+.work-card input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #aeb9b3;
+  border-radius: 0.5rem;
+  background: #fff;
+  font: inherit;
+}
+
+.work-card button {
+  margin-top: 0.25rem;
+  padding: 0.8rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #1133cb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.chore-description {
+  min-height: 2.5rem;
+  color: #5d6962;
+}
+
+#work-message[data-error="true"] {
+  color: #a32121;
+}
+
+#admin-chore-message[data-error="true"] {
+  color: #a32121;
+}
+
+.work-card label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.work-card textarea {
+  display: block;
+  width: 100%;
+  min-height: 8rem;
+  padding: 0.75rem;
+  border: 1px solid #aeb9b3;
+  border-radius: 0.5rem;
+  font: inherit;
+  resize: vertical;
+}
+
+.work-card textarea:focus-visible {
+  outline: 3px solid #2f7657;
+  outline-offset: 2px;
+}
+
+.admin-chore-button {
+  display: block;
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: 1px solid #1133cb;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #1133cb;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-chore-form {
+  margin-bottom: 1.25rem;
+}
+
+.form-actions {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.form-actions button {
+  flex: 1;
+}
+
+.work-card .secondary-button {
+  border: 1px solid #aeb9b3;
+  background: #fff;
+  color: #17231c;
+}

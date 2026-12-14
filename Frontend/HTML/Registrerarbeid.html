@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrer arbeid</title>
+    <link rel="stylesheet" href="../Css/Navstyle.css" />
+    <link rel="stylesheet" href="../Css/Registrerarbeidstyle.css" />
+  </head>
+  <body>
+    <nav class="navigation" aria-label="Hovedmeny">
+      <a href="/HTML/index.html">Hjem</a>
+      <a href="/HTML/familie.html">Familie</a>
+      <a class="active" href="/HTML/Registrerarbeid.html" aria-current="page">Husarbeid</a>
+      <a href="/HTML/familie.html">Profil</a>
+      <button id="logout-button" type="button">Logg ut</button>
+    </nav>
+
+    <main class="work-registration">
+      <h1>Registrer arbeid</h1>
+      <button id="show-admin-chore" class="admin-chore-button" type="button" hidden>
+        Legg til ny oppgave
+      </button>
+      <form id="admin-chore-form" class="work-card admin-chore-form" hidden>
+        <h2>Ny husarbeidsoppgave</h2>
+        <label for="chore-name">Navn på oppgaven</label>
+        <input id="chore-name" name="name" maxlength="100" required />
+        <label for="chore-description-input">Beskrivelse</label>
+        <textarea id="chore-description-input" name="description" rows="3" maxlength="500"></textarea>
+        <label for="chore-points">Poeng</label>
+        <input id="chore-points" name="points" type="number" min="1" max="100" value="1" required />
+        <div class="form-actions">
+          <button type="submit">Legg til oppgave</button>
+          <button id="cancel-admin-chore" class="secondary-button" type="button">Avbryt</button>
+        </div>
+        <p id="admin-chore-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="completion-form" class="work-card">
+        <label for="chore">Velg husarbeid</label>
+        <select id="chore" name="choreId" required>
+          <option value="">Laster oppgaver...</option>
+        </select>
+        <div id="chore-description" class="chore-description"></div>
+        <button type="submit">Registrer utført arbeid</button>
+        <p id="work-message" role="status" aria-live="polite"></p>
+      </form>
+    </main>
+    <script src="../JS/work.js" defer></script>
+  </body>
+</html>

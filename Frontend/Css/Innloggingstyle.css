@@ -1,0 +1,69 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  padding: 1rem;
+  place-items: center;
+  background: #f2f4f3;
+  color: #17231c;
+  font-family: Arial, sans-serif;
+}
+
+.auth-card {
+  width: min(100%, 26rem);
+  padding: 2rem;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.5rem 2rem #17231c1a;
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+form {
+  display: grid;
+  gap: 0.65rem;
+}
+
+input {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  padding: 0.75rem;
+  border: 1px solid #aeb8b1;
+  border-radius: 0.4rem;
+  font: inherit;
+}
+
+form button {
+  padding: 0.8rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: #1133cb;
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+
+.text-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #1133cb;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+#form-message {
+  min-height: 1.5em;
+}
+
+#form-message[data-error="true"] {
+  color: #a32121;
+}
